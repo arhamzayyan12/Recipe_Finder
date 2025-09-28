@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Recipe Finder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ Recipe Finder</h1>
+            <p>Find delicious recipes using ingredients you have at home</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <div class="search-bar">
+                    <input type="text" id="ingredientsInput" placeholder="Enter ingredients (comma-separated, e.g., chicken, rice, tomato)">
+                    <button id="searchBtn">Find Recipes</button>
+                </div>
+                <button id="clearBtn" class="clear-btn" style="display: none;">Clear Results</button>
+            </div>
+
+            <div id="loadingMessage" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Finding delicious recipes for you...</p>
+            </div>
+
+            <div id="errorMessage" class="error" style="display: none;"></div>
+
+            <div id="resultsContainer" class="results-container" style="display: none;">
+                <h2 id="resultsTitle"></h2>
+                <div id="recipesGrid" class="recipes-grid"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

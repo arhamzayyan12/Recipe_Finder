@@ -1,0 +1,15 @@
+# Recipe Finder Web App Requirements
+# This static web app has minimal dependencies
+
+# Python 3.6+ (uses built-in libraries only)
+# - http.server (built-in)
+# - socketserver (built-in) 
+# - os (built-in)
+# - sys (built-in)
+# - pathlib (built-in)
+
+# No additional Python packages need to be installed
+# All required modules are part of Python's standard library
+
+# To run the application:
+# python app.py
